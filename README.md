@@ -112,7 +112,7 @@ This is my **`.github`** special repository — the **community & automation hub
 [![GitHub](https://img.shields.io/badge/GitHub-rudra496-181717?style=for-the-badge&logo=github)](https://github.com/rudra496)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-rudrasarker-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/rudrasarker)
 [![X / Twitter](https://img.shields.io/badge/X-@Rudra496-000000?style=for-the-badge&logo=x)](https://x.com/Rudra496)
-[![YouTube](https://img.shields.io/badge/YouTube-@rudrasarker9732-FF0000?style=for-the-badge&logo=youtube)](https://youtube.com/@rudrasarker9732)
+[![YouTube](https://img.shields.io/badge/YouTube-@rudrasarker496-FF0000?style=for-the-badge&logo=youtube)](https://youtube.com/@rudrasarker496)
 [![Dev.to](https://img.shields.io/badge/Dev.to-rudra__sarker-000000?style=for-the-badge&logo=devdotto)](https://dev.to/rudra_sarker)
 [![Portfolio](https://img.shields.io/badge/Portfolio-rudra496.github.io-2ecc71?style=for-the-badge&logo=githubpages&logoColor=white)](https://rudra496.github.io/site)
 
