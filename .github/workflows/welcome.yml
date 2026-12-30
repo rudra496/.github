@@ -6,6 +6,7 @@ on:
     types: [opened, reopened]
 jobs:
   welcome:
+    if: github.actor != 'dependabot[bot]' && !endsWith(github.actor, '[bot]')
     runs-on: ubuntu-latest
     permissions:
       issues: write
