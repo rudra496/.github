@@ -10,13 +10,13 @@
 <a href="https://github.com/rudra496?tab=followers"><img src="https://img.shields.io/github/followers/rudra496?style=for-the-badge&logo=github&label=Followers&color=ff6b6b&labelColor=000" /></a>
 <a href="https://github.com/rudra496?tab=repositories"><img src="https://img.shields.io/github/repos/rudra496?style=for-the-badge&logo=github&label=Public%20Repos&color=904e95&labelColor=000" /></a>
 <a href="https://github.com/rudra496"><img src="https://img.shields.io/badge/Focus-AI%20%7C%20Robotics%20%7C%20IoT-ff9f43?style=for-the-badge&logo=hackthebox&logoColor=white&labelColor=000" /></a>
-<a href="https://rudra496.github.io/site"><img src="https://img.shields.io/badge/Portfolio-rudra496.github.io-2ecc71?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=000" /></a>
+<a href="https://rudrasarker.is-a.dev/site/"><img src="https://img.shields.io/badge/Portfolio-rudrasarker.is--a.dev-2ecc71?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=000" /></a>
 
 <br/><br/>
 
 <!-- TYPING ANIMATION -->
-<a href="https://rudra496.github.io/site">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&pause=1000&color=F73165&width=620&center=true&lines=AI+Developer+%7C+Robotics+%26+IoT+Engineer;3rd+Year+IPE+%40+SUST%2C+Bangladesh;Open+Source+Builder+%7C+23%2B+Public+Repos;Building+tools+that+solve+real+problems+%F0%9F%9A%80" alt="Typing SVG" />
+<a href="https://rudrasarker.is-a.dev/site/">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&pause=1000&color=F73165&width=620&center=true&lines=AI+Developer+%7C+Robotics+%26+IoT+Engineer;4th+Year+IPE+%40+SUST%2C+Bangladesh;Open+Source+Builder+%7C+45+Public+Repos;Building+tools+that+solve+real+problems+%F0%9F%9A%80" alt="Typing SVG" />
 </a>
 
 </div>
@@ -52,7 +52,7 @@ This is my **`.github`** special repository — the **community & automation hub
 | 🛡️ **[AI Code Trust Validator](https://github.com/rudra496/ai-code-trust-validator)** | <a href="https://github.com/rudra496/ai-code-trust-validator"><img src="https://img.shields.io/github/stars/rudra496/ai-code-trust-validator?style=social" /></a> | Open-source security scanner for AI-generated code. Detects vulnerabilities, backdoors & hallucinations. |
 | 👁️ **[SightlineAI](https://github.com/rudra496/sightlineai)** | <a href="https://github.com/rudra496/sightlineai"><img src="https://img.shields.io/github/stars/rudra496/sightlineai?style=social" /></a> | AI smart glasses for the blind — real-time object detection, TTS & navigation. Assistive tech for 2.2B+ people. |
 
-👉 **See all 23+ projects → [github.com/rudra496?tab=repositories](https://github.com/rudra496?tab=repositories)**
+👉 **See all 45 projects → [github.com/rudra496?tab=repositories](https://github.com/rudra496?tab=repositories)**
 
 <!-- NEON DIVIDER -->
 <img src="https://capsule-render.vercel.app/api?type=slice&color=gradient&customColorList=0,6,12,20,6,0&height=28&section=divider&text=&fontSize=0" width="100%" />
@@ -114,7 +114,7 @@ This is my **`.github`** special repository — the **community & automation hub
 [![X / Twitter](https://img.shields.io/badge/X-@Rudra496-000000?style=for-the-badge&logo=x)](https://x.com/Rudra496)
 [![YouTube](https://img.shields.io/badge/YouTube-@rudrasarker496-FF0000?style=for-the-badge&logo=youtube)](https://youtube.com/@rudrasarker496)
 [![Dev.to](https://img.shields.io/badge/Dev.to-rudra__sarker-000000?style=for-the-badge&logo=devdotto)](https://dev.to/rudra_sarker)
-[![Portfolio](https://img.shields.io/badge/Portfolio-rudra496.github.io-2ecc71?style=for-the-badge&logo=githubpages&logoColor=white)](https://rudra496.github.io/site)
+[![Portfolio](https://img.shields.io/badge/Portfolio-rudrasarker.is--a.dev-2ecc71?style=for-the-badge&logo=githubpages&logoColor=white)](https://rudrasarker.is-a.dev/site/)
 
 </div>
 
@@ -122,7 +122,7 @@ This is my **`.github`** special repository — the **community & automation hub
 
 <div align="center">
 
-**[⭐ Star my repos](https://github.com/rudra496?tab=repositories) · [👤 Follow me](https://github.com/rudra496?tab=followers) · [🌐 Portfolio](https://rudra496.github.io/site)**
+**[⭐ Star my repos](https://github.com/rudra496?tab=repositories) · [👤 Follow me](https://github.com/rudra496?tab=followers) · [🌐 Portfolio](https://rudrasarker.is-a.dev/site/)**
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:e96443,100:904e95&height=100&section=footer&text=&fontSize=0" width="100%" />
 
