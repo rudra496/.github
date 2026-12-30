@@ -14,7 +14,7 @@ a public issue.** Instead, report it privately using one of these methods:
    Go to the repository → **Security** → **Advisories** → **Report a vulnerability**.
    This keeps the report private and lets us coordinate a fix.
 2. **Email** —
-   Send details to **rudrasarker125@gmail.com** with the subject
+   Send details to **rudrasarker130@gmail.com** with the subject
    `[SECURITY] <repo-name>`.
 
 Please include:
